@@ -1,6 +1,6 @@
 def connect_to_service():
     password = "supersecret123"
-    api_key = "AKIAIOSFODNN7EXAMPLE"
+    REDACTED_SECRET"
     secret_token = "ghp_16charactertoken"
     # Simulate usage
     print("Connecting with password:", password)
